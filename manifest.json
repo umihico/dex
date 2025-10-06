@@ -1,0 +1,34 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "assets/dex-icon.png"
+      },
+      "default_title": "Open Dex"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "js": [ "contentscript.js" ],
+      "matches": [ "*://*.linkedin.com/*", "*://*.facebook.com/*", "*://*.instagram.com/*", "*://*.getdex.com/*", "*://*.twitter.com/*", "*://*.x.com/*", "*://*.mail.google.com/*", "*://*.superhuman.com/*", "*://*.live.com/*", "*://*.outlook.com/*", "*://*.office.com/*", "*://*.google.com/*" ],
+      "run_at": "document_end"
+   } ],
+   "description": "Be better at relationships with Dex. Visualize, understand, and manage your relationships for free.",
+   "homepage_url": "http://getdex.com",
+   "host_permissions": [ "*://*.linkedin.com/*", "*://*.facebook.com/*", "*://*.instagram.com/*", "*://*.getdex.com/*", "*://*.twitter.com/*", "*://*.x.com/*", "*://*.mail.google.com/*", "*://*.superhuman.com/*", "*://*.live.com/*", "*://*.outlook.com/*", "*://*.office.com/*", "*://*.google.com/*" ],
+   "icons": {
+      "128": "assets/dex-icon.png",
+      "16": "assets/dex-icon.png",
+      "48": "assets/dex-icon.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAhoKAPsQbtRXPVMJMHJBCOwvdAgXkSe/b9itb6ID0YdrCU7sRAzxpDCQIJHDVvh0UiPvh8SfPAWBkyTCGdzsUq8AziRtuS6d/6j9uxNpXAq9I9dNqBkFLLcbrbXt9D4bulxApca+4CGZ0Timsr8HK6XRxH6X1OTO+BLmyk7P8PXtlWymUiS/FjSZixYECsGe1MNLYMv/vbCBgL4D5U2Lsb/UGGw8Vvune44VgtA1d+Gu/fOtHlP7AfPIiH+Gq+xW//0bqy8OGyCQucsERLVhwzoySSwaCJz3bYCpqfobVi24dAlMcmCV/aVDXkKLwiwVAQz8rl+NvF/iYSWSk3mpXdQIDAQAB",
+   "manifest_version": 3,
+   "name": "Dex for Chrome - Personal CRM and Rolodex",
+   "permissions": [ "storage", "tabs", "activeTab", "cookies", "scripting" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.0.8",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "assets/*" ]
+   } ]
+}

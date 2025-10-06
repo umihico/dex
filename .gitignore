@@ -1,0 +1,10 @@
+# Built files
+*.js
+*.js.map
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
